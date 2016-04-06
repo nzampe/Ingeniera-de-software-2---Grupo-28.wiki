@@ -4,4 +4,7 @@
 
 22/03/2016 - Se acordó una reunión con el cliente para la segunda entrevista, ésta reunión se llevará a cabo al día siguiente (23/03/2016) a las 17:00.
 
+29/03/2016 - Se comenzó la realización del SRS.
+
+06/04/2016 - Se finalizó el SRS y se entregó junto con los modelos de entrevista.
 
