@@ -6,5 +6,5 @@
 
 29/03/2016 - Se comenzó la realización del SRS.
 
-06/04/2016 - Se finalizó el SRS y se entregó junto con los modelos de entrevista. Los archivos de la primer entrega se encuentran en: https://drive.google.com/drive/folders/0B0B4Km8TpeHgaGo3OEQ3Rk40elk
+06/04/2016 - Se finalizó el SRS y se entregó junto con los modelos de entrevista. Los archivos de la primer entrega se encuentran en: https://drive.google.com/file/d/0B0B4Km8TpeHgb3gwMlpvNXpiWDQ/view
 
