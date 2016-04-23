@@ -8,4 +8,7 @@
 
 06/04/2016 - Se finalizó el SRS y se entregó junto con los modelos de entrevista. Los archivos de la primer entrega se encuentran en: https://drive.google.com/file/d/0B0B4Km8TpeHgb3gwMlpvNXpiWDQ/view
 
-20/06/2016 - Se finalizaron las historias de usuarios y el DER. Éste último se puede visualizar en: https://drive.google.com/open?id=0B0B4Km8TpeHgb3F1Znk0RWpRTWc
+20/04/2016 - Se finalizaron las historias de usuarios y el DER. Éste último se puede visualizar en:           https://drive.google.com/open?id=0B0B4Km8TpeHgb3F1Znk0RWpRTWc
+
+22/04/2016 Se realizó la reentrega de la primera entrega. Se puede visualizar en: 
+https://drive.google.com/open?id=0B0B4Km8TpeHgWXl2MEFsNG1YLXc
